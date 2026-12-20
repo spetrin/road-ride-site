@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Road & Ride – Motorradreisen</title>
+  <title>Road &amp; Ride | Reisetagebuch</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home-diary.css" />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VPLLE4FW3R"></script>
@@ -37,33 +38,30 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Aufsteigen und losfahren!</h1>
-        <p>Wir planen Touren, die man gern weiterempfiehlt.</p>
+        <h1>Unser Reisetagebuch</h1>
+        <p>Wir starten in Trier und halten fest, was uns in Erinnerung bleibt: schöne Straßen, spontane Stopps und Ausblicke, für die sich ein Umweg lohnt.</p>
         <div class="hero-actions">
-          <a class="btn" href="trips_de.html">Touren ansehen</a>
-          <a class="btn btn-outline" href="about_de.html">Kontakt aufnehmen</a>
+          <a class="btn" href="#latest-entry">Zum neuesten Eintrag</a>
+          <a class="btn btn-outline" href="trips_de.html">Alle Touren</a>
         </div>
       </div>
     </section>
 
-    <section class="features container">
-      <article>
-        <h3>Erprobte Routen</h3>
-        <p>Kurze und lange Strecken auf malerischen Straßen mit praktischen Stopps und Servicepunkten.</p>
-      </article>
-      <article>
-        <h3>Erlebnisse teilen</h3>
-        <p>Fügen Sie Notizen, Bilder und Tipps hinzu – wir bauen eine Inspirationsbibliothek für Rider:innen.</p>
-      </article>
-      <article>
-        <h3>Fertige Pakete</h3>
-        <p>Erhalten Sie Karten, Empfehlungen und Sehenswürdigkeiten auf einen Blick.</p>
+    <section class="diary-feature container" id="latest-entry" aria-labelledby="latest-entry-title">
+      <article class="diary-feature-card">
+        <img class="diary-feature-image" src="images/ryker-summer-2026-anime/17-reben.webp" alt="Eine Flussschleife zwischen Weinbergen" width="1200" height="675">
+        <div class="diary-feature-copy">
+          <p class="diary-feature-label">Neuester Eintrag · Sommer 2026</p>
+          <h2 id="latest-entry-title">Sommer auf dem Ryker</h2>
+          <p>Ein paar Ausfahrten ab Trier: Weinberge an der Mosel, Ausblicke auf die Saar, alte Türme und Waldwege. Dazu gibt es Fotos und eine Karte mit den Stopps, die uns in Erinnerung geblieben sind.</p>
+          <a class="section-cta diary-feature-link" href="trip-ryker-summer-2026_de.html">Fototagebuch öffnen <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </section>
 
     <section class="latest container" aria-labelledby="latest-trips-heading">
       <div class="section-header">
-        <h2 id="latest-trips-heading">Neueste Reisen</h2>
+        <h2 id="latest-trips-heading">Weitere Touren</h2>
         <a class="section-cta" href="trips_de.html">Alle ansehen</a>
       </div>
       <div class="cards">

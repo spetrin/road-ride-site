@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Road & Ride — мотопутешествия</title>
+  <title>Road &amp; Ride | Дневник поездок</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home-diary.css" />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VPLLE4FW3R"></script>
@@ -37,33 +38,30 @@
   <main>
     <section class="hero">
       <div class="container">
-        <h1>Седлай байк и поехали!</h1>
-        <p>Мы прокладываем маршруты, которыми хочется делиться.</p>
+        <h1>Дневник поездок</h1>
+        <p>Выезжаем из Трира и записываем то, что хочется запомнить: красивые дороги, неожиданные остановки и виды, ради которых стоит свернуть.</p>
         <div class="hero-actions">
-          <a class="btn" href="trips.html">Смотреть маршруты</a>
-          <a class="btn btn-outline" href="about.html">Связаться с нами</a>
+          <a class="btn" href="#latest-entry">К последней записи</a>
+          <a class="btn btn-outline" href="trips.html">Все поездки</a>
         </div>
       </div>
     </section>
 
-    <section class="features container">
-      <article>
-        <h3>Проверенные дороги</h3>
-        <p>Короткие и протяжённые маршруты по живописным трассам с удобными остановками и сервисами.</p>
-      </article>
-      <article>
-        <h3>Обмен опытом</h3>
-        <p>Добавляйте заметки, фото и советы — создаём библиотеку вдохновения для всех мотолюбителей.</p>
-      </article>
-      <article>
-        <h3>Готовые планы</h3>
-        <p>Получайте пакеты с картами, рекомендациями и списком достопримечательностей.</p>
+    <section class="diary-feature container" id="latest-entry" aria-labelledby="latest-entry-title">
+      <article class="diary-feature-card">
+        <img class="diary-feature-image" src="images/ryker-summer-2026-anime/17-reben.webp" alt="Изгиб реки среди виноградников" width="1200" height="675">
+        <div class="diary-feature-copy">
+          <p class="diary-feature-label">Последняя запись · Лето 2026</p>
+          <h2 id="latest-entry-title">Лето на Ryker</h2>
+          <p>Несколько выездов из Трира: виноградники Мозеля, виды на Саар, старые башни и лесные тропы. Фотографии и карта остановок, которые запомнились.</p>
+          <a class="section-cta diary-feature-link" href="trip-ryker-summer-2026.html">Открыть фотодневник <span aria-hidden="true">→</span></a>
+        </div>
       </article>
     </section>
 
     <section class="latest container" aria-labelledby="latest-trips-heading">
       <div class="section-header">
-        <h2 id="latest-trips-heading">Последние поездки</h2>
+        <h2 id="latest-trips-heading">Другие поездки</h2>
         <a class="section-cta" href="trips.html">Смотреть все</a>
       </div>
       <div class="cards">
