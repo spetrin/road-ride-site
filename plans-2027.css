@@ -76,3 +76,21 @@
 .andermatt-budget p{font-size:.85rem;color:#52636e}
 .andermatt-budget .plan-note-links{font-size:.85rem}
 @media(max-width:700px){.andermatt-cover,.andermatt-detail{grid-template-columns:minmax(0,1fr)}.andermatt-cover figure img{height:auto;min-height:0;max-height:300px;aspect-ratio:16/10}.andermatt-detail{padding:16px;gap:18px}.andermatt-budget{padding:15px}.andermatt-plan{margin-bottom:32px}.plan-jump a{flex-grow:1}.andermatt-route-list li{font-size:.8rem;gap:7px}}
+
+/* Augsburg day loop */
+#augsburg{scroll-margin-top:94px}
+.augsburg-cover{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}
+.augsburg-map{margin:0;display:flex;flex-direction:column;justify-content:center;background:#e5eee3;min-width:0}
+.augsburg-map img{width:100%;height:auto;display:block}
+.augsburg-map figcaption{font-size:.77rem;padding:10px 14px;line-height:1.45;color:#355448}
+.augsburg-nav-title{margin:20px 0 4px;font-size:1.05rem}
+.augsburg-nav{display:grid;gap:7px;margin:12px 0 0}
+.augsburg-nav a{background:#edf4fa;border:1px solid #d7e4f0;border-radius:8px;display:flex;align-items:center;min-height:44px;padding:8px 12px;color:var(--accent-dark);text-decoration:none;font-weight:650;font-size:.88rem}
+.augsburg-nav a:hover{background:#dfeafa}
+.augsburg-timeline{list-style:none;padding:0;margin:0}
+.augsburg-timeline li{display:grid;grid-template-columns:minmax(76px,auto) minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid #e7ecee}
+.augsburg-timeline time{color:#087e76;font-size:.85rem;font-weight:700;white-space:nowrap;align-self:start;padding-top:2px}
+.augsburg-timeline strong{font-size:.96rem;color:#173b55}
+.augsburg-timeline p{margin:4px 0 0;font-size:.84rem;color:#52636e}
+.augsburg-practical{margin-top:22px!important}
+@media(max-width:700px){.augsburg-cover{grid-template-columns:minmax(0,1fr)}.augsburg-map img{max-height:430px;object-fit:contain}.augsburg-timeline li{gap:9px}.augsburg-timeline time{font-size:.79rem}}
